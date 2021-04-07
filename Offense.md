@@ -5,7 +5,7 @@
 
 ***
 ## Таблица сервиса
-![таблица](https://lh6.googleusercontent.com/NBnyaTsw8RH-tj6JK6wPHcTrEIWamJT7QskCTbcAw1ouw5hhKxvaSnB8HbKMBFDnWHzZ_gkdxJHpJGE5p3hE=w1920-h937)
+![таблица](https://github.com/Sataichi/Zalupa/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.JPG?raw=true)
 
 ***
 ## Данные в базе данных
